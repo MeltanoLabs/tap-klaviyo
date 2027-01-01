@@ -43,8 +43,8 @@ test = [
 ]
 typing = [
     { include-group = "test" },
-    "mypy>=2.4.1",
-    "ty>=0.0.112",
+    "mypy>=2.5.0",
+    "ty>=1.5.0",
 ]
 
 [build-system]
